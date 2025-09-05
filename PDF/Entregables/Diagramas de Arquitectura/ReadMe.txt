@@ -1,0 +1,1 @@
+El archivo Diagrama Arquitectura.json se puede importar en la aplicación https://stan-smith.github.io/FossFLOW/ para poder visualizarlo mejor.
